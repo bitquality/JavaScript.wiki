@@ -58,3 +58,12 @@ manifest.json:
       `"default_icon": "icon.png"`
   `}`
 `}`
+
+Deployment Process:
+
+Put the above required files in a folder
+Launch chrome extensions: chrome://extensions
+Select Pack Extension tab , Select Browse Directory(e.g. files) and select the folder to upload. Ignore the private key for local deployment testing. click "Pack Extension" tab and it will generate two files files.crx, files.pem
+Move the .crx file inside files browser directory.
+Go to Manage Extensions again and select "Load UnPacked" Tab and browse the files directory again.
+Refresh the page and it will be running in the background now.
