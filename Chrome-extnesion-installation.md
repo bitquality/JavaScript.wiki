@@ -1,5 +1,7 @@
 Minimum set of files required are : manifest.json
 
+https://github.com/mrcoles/full-page-screen-capture-chrome-extension/blob/master/api.js 
+
 Additional files required are : content.js/background.js  and one .html file
 
 Sample content.JS content:
