@@ -1,0 +1,4 @@
+Learn the concepts: 
+
+https://stackoverflow.com/questions/26015497/how-to-resize-then-crop-an-image-with-canvas?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+
