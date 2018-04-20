@@ -6,3 +6,5 @@ https://yellowpencil.com/blog/cropping-images-with-javascript/
 
 https://www.script-tutorials.com/html5-image-crop-tool/
 
+
+http://theiteducation.com/html5-canvas-image-crop-tutorial
