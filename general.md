@@ -62,3 +62,32 @@ document.querySelector('#start').addEventListener('click', function(event) {
     left: 0px;
     z-index: 99999;
 }
+
+
+
+---------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.democlass {
+    color: red;
+}
+</style>
+</head>
+<body>
+
+<h1 class="democlass">Hello World</h1>
+
+<p>Click the button to add a class attribute with the value of "democlass" to the h1 element.</p>
+
+<button onclick="myFunction()">Try it</button>
+
+<script>
+function myFunction() {
+    document.getElementsByTagName("H1")[0].setAttribute("style", "color: blue;color: green;"); 
+}
+</script>
+
+</body>
+</html>
