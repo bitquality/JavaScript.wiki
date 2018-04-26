@@ -53,3 +53,12 @@ document.querySelector('#start').addEventListener('click', function(event) {
   pending_request_id = chrome.desktopCapture.chooseDesktopMedia(
       DESKTOP_MEDIA, onAccessApproved);
 });
+
+
+
+#icon_wrapper {
+    position: fixed;
+    top: 25%;
+    left: 0px;
+    z-index: 99999;
+}
