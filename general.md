@@ -37,3 +37,19 @@ element.style {
 toast-button.yt-notification-action-renderer {
     padding-right: 8px;
 }
+
+
+
+'use strict';
+
+const DESKTOP_MEDIA = ['screen', 'window', 'tab', 'audio'];
+
+var pending_request_id = null;
+var pc1 = null;
+var pc2 = null;
+
+// Launch the chooseDesktopMedia().
+document.querySelector('#start').addEventListener('click', function(event) {
+  pending_request_id = chrome.desktopCapture.chooseDesktopMedia(
+      DESKTOP_MEDIA, onAccessApproved);
+});
