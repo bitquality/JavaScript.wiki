@@ -4,6 +4,8 @@ https://stackoverflow.com/questions/39693559/opening-a-message-port-between-back
 
 https://stackoverflow.com/questions/32777310/messaging-between-content-script-and-background-page-in-a-chrome-extension-is-no
 
+https://github.com/devtools-html/extension-examples/tree/master/messaging
+
  Cross domain sport frames
  
 https://www.sport.es/es/
