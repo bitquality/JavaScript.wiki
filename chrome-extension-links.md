@@ -13,3 +13,17 @@ https://www.sport.es/es/
 https://www.sitepoint.com/community/t/image-mouseover-that-follows-cursor/3407/2
 
 https://stackoverflow.com/questions/15798360/show-div-on-scrolldown-after-800px
+
+https://stackoverflow.com/questions/3437786/get-the-size-of-the-screen-current-web-page-and-browser-window
+
+
+If you are using jQuery, you can get the size of the window or the document using jQuery methods:
+
+`$(window).height();   // returns height of browser viewport`
+`$(document).height(); // returns height of HTML document (same as pageHeight in screenshot)`
+`$(window).width();   // returns width of browser viewport`
+`$(document).width(); // returns width of HTML document (same as pageWidth in screenshot)`
+`For screen size you can use the screen object in the following way:`
+
+`screen.height;`
+`screen.width;`
