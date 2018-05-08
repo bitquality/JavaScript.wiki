@@ -9,3 +9,5 @@ https://github.com/devtools-html/extension-examples/tree/master/messaging
  Cross domain sport frames
  
 https://www.sport.es/es/
+
+https://www.sitepoint.com/community/t/image-mouseover-that-follows-cursor/3407/2
