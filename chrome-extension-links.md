@@ -1,0 +1,9 @@
+https://stackoverflow.com/questions/17246133/contexts-and-methods-for-communication-between-the-browser-action-background-sc
+
+https://stackoverflow.com/questions/39693559/opening-a-message-port-between-background-and-content-script-for-a-chrome-extens
+
+https://stackoverflow.com/questions/32777310/messaging-between-content-script-and-background-page-in-a-chrome-extension-is-no
+
+ Cross domain sport frames
+ 
+https://www.sport.es/es/
