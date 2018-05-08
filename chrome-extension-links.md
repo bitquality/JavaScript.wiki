@@ -32,3 +32,6 @@ If you are using jQuery, you can get the size of the window or the document usin
 `screen.height;`
 
 `screen.width;`
+
+
+https://stackoverflow.com/questions/45440985/how-to-pass-a-message-from-a-chrome-extension-background-script-to-a-content-scr
