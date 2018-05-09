@@ -37,3 +37,5 @@ If you are using jQuery, you can get the size of the window or the document usin
 https://stackoverflow.com/questions/45440985/how-to-pass-a-message-from-a-chrome-extension-background-script-to-a-content-scr
 
 https://stackoverflow.com/questions/4532236/how-to-access-the-webpage-dom-rather-than-the-extension-page-dom
+
+https://stackoverflow.com/questions/14245334/chrome-extension-sendmessage-from-background-to-content-script-doesnt-work
