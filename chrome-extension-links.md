@@ -1,3 +1,5 @@
+http://seleniumhq.github.io/selenium/docs/api/javascript/index.html
+
 https://stackoverflow.com/questions/17246133/contexts-and-methods-for-communication-between-the-browser-action-background-sc
 
 https://stackoverflow.com/questions/39693559/opening-a-message-port-between-background-and-content-script-for-a-chrome-extens
