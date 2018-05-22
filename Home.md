@@ -7,3 +7,6 @@ A function with anonymous function and call another function:
   `alert("Hello "+name);`
 
 `})('gopi krishna mullapudi'),1000);`
+
+
+https://github.com/christian-bromann/awesome-selenium
